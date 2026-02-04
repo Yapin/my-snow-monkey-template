@@ -1,0 +1,10 @@
+/*!
+ * My Snow Monkey custom styles
+ * このファイルをエントリーポイントとして SCSS を記述します。
+ *
+ * 開発時: npm run dev
+ * 本番ビルド: npm run build
+ */
+
+@use 'common';
+@use 'front-page';
